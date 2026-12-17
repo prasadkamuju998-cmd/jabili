@@ -79,7 +79,7 @@ export default function Home() {
           <section>
             <h3>{result.language === 'telugu' ? 'In English' : 'Corrected'}</h3>
             <p>{result.english}</p>
-            <button onClick={() => listen(result.english)}>🔊 Listen</button>
+            <button onClick={() => listen(result.english)}>🔊 Listen kkk</button>
           </section>
           <section><h3>More natural way</h3><p>{result.natural}</p></section>
           {result.notes?.length > 0 && (
